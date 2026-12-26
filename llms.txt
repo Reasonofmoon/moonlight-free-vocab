@@ -20,6 +20,7 @@
 ## Classic books, 20 words each
 - [The Wonderful Adventures of Nils](https://devlog.moonlang.com/moonlight-free-vocab/classics/adventures-of-nils/), Selma Lagerlöf
 - [The Aesop for Children](https://devlog.moonlang.com/moonlight-free-vocab/classics/aesop-for-children/), Aesop
+- [After Twenty Years](https://devlog.moonlang.com/moonlight-free-vocab/classics/after-twenty-years/), O. Henry
 - [Alice's Adventures in Wonderland](https://devlog.moonlang.com/moonlight-free-vocab/classics/alice/), Lewis Carroll
 - [American Fairy Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/american-fairy-tales/), L. Frank Baum
 - [Anne of Green Gables](https://devlog.moonlang.com/moonlight-free-vocab/classics/anne-of-green-gables/), L. M. Montgomery
@@ -30,6 +31,8 @@
 - [The Adventures of a Brownie](https://devlog.moonlang.com/moonlight-free-vocab/classics/brownie/), Dinah Craik
 - [The Tale of Bunny Cotton-Tail](https://devlog.moonlang.com/moonlight-free-vocab/classics/bunny-cotton-tail/), Laura Rountree Smith
 - [The Call of the Wild](https://devlog.moonlang.com/moonlight-free-vocab/classics/call-of-the-wild/), Jack London
+- [The Canterville Ghost](https://devlog.moonlang.com/moonlight-free-vocab/classics/canterville-ghost/), Oscar Wilde
+- [The Cask of Amontillado](https://devlog.moonlang.com/moonlight-free-vocab/classics/cask-of-amontillado/), Edgar Allan Poe
 - [Celtic Fairy Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/celtic-fairy-tales/), Joseph Jacobs
 - [A Child's Garden of Verses](https://devlog.moonlang.com/moonlight-free-vocab/classics/childs-garden-of-verses/), Robert Louis Stevenson
 - [Chinese Mother Goose Rhymes](https://devlog.moonlang.com/moonlight-free-vocab/classics/chinese-mother-goose/), Isaac Taylor Headland
@@ -39,11 +42,13 @@
 - [Dracula](https://devlog.moonlang.com/moonlight-free-vocab/classics/dracula/), Bram Stoker
 - [English Fairy Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/english-fairy-tales/), Joseph Jacobs
 - [Filipino Popular Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/filipino-popular-tales/), Dean S. Fansler
+- [The Fir Tree](https://devlog.moonlang.com/moonlight-free-vocab/classics/fir-tree/), Hans Christian Andersen
 - [The Tale of the Flopsy Bunnies](https://devlog.moonlang.com/moonlight-free-vocab/classics/flopsy-bunnies/), Beatrix Potter
 - [Flower Fables](https://devlog.moonlang.com/moonlight-free-vocab/classics/flower-fables/), Louisa May Alcott
 - [Frankenstein; or, The Modern Prometheus](https://devlog.moonlang.com/moonlight-free-vocab/classics/frankenstein/), Mary Shelley
 - [Georgian Folk Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/georgian-folk-tales/), Marjory Wardrop
 - [The Giant Crab](https://devlog.moonlang.com/moonlight-free-vocab/classics/giant-crab/), W. H. D. Rouse
+- [The Gift of the Magi](https://devlog.moonlang.com/moonlight-free-vocab/classics/gift-of-the-magi/), O. Henry
 - [The Gingerbread Boy](https://devlog.moonlang.com/moonlight-free-vocab/classics/gingerbread-boy/), Laura Rountree Smith
 - [The Golden Maiden](https://devlog.moonlang.com/moonlight-free-vocab/classics/golden-maiden/), A. G. Seklemian
 - [The King of the Golden River](https://devlog.moonlang.com/moonlight-free-vocab/classics/golden-river/), John Ruskin
@@ -51,6 +56,7 @@
 - [The Great Gatsby](https://devlog.moonlang.com/moonlight-free-vocab/classics/great-gatsby/), F. Scott Fitzgerald
 - [The Happy Prince and Other Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/happy-prince/), Oscar Wilde
 - [Hawaiian Folk Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/hawaiian-folk-tales/), Thomas G. Thrum
+- [The Fall of the House of Usher](https://devlog.moonlang.com/moonlight-free-vocab/classics/house-of-usher/), Edgar Allan Poe
 - [Household Stories](https://devlog.moonlang.com/moonlight-free-vocab/classics/household-stories/), The Brothers Grimm
 - [Indian Fairy Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/indian-fairy-tales/), Joseph Jacobs
 - [Indian Why Stories](https://devlog.moonlang.com/moonlight-free-vocab/classics/indian-why-stories/), Frank B. Linderman
@@ -60,18 +66,23 @@
 - [The Tale of Mr. Jeremy Fisher](https://devlog.moonlang.com/moonlight-free-vocab/classics/jeremy-fisher/), Beatrix Potter
 - [Jewish Fairy Stories](https://devlog.moonlang.com/moonlight-free-vocab/classics/jewish-fairy-stories/), Gerald Friedlander
 - [The Tale of Johnny Town-Mouse](https://devlog.moonlang.com/moonlight-free-vocab/classics/johnny-town-mouse/), Beatrix Potter
+- [The Celebrated Jumping Frog](https://devlog.moonlang.com/moonlight-free-vocab/classics/jumping-frog/), Mark Twain
 - [Just So Stories](https://devlog.moonlang.com/moonlight-free-vocab/classics/just-so-stories/), Rudyard Kipling
 - [The Kitten's Garden of Verses](https://devlog.moonlang.com/moonlight-free-vocab/classics/kittens-garden/), Oliver Herford
 - [Korean Fairy Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/korean-fairy-tales/), William Elliot Griffis
 - [Korean Folk Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/korean-folk-tales/), Im Bang and Yi Ryuk
 - [Laboulaye's Fairy Book](https://devlog.moonlang.com/moonlight-free-vocab/classics/laboulaye-fairy-book/), Édouard Laboulaye
+- [The Lady, or the Tiger?](https://devlog.moonlang.com/moonlight-free-vocab/classics/lady-or-the-tiger/), Frank R. Stockton
 - [The Land of Lost Toys](https://devlog.moonlang.com/moonlight-free-vocab/classics/land-of-lost-toys/), Juliana Horatia Ewing
+- [The Last Leaf](https://devlog.moonlang.com/moonlight-free-vocab/classics/last-leaf/), O. Henry
 - [The Laughing Prince](https://devlog.moonlang.com/moonlight-free-vocab/classics/laughing-prince/), Parker Fillmore
 - [The Light Princess](https://devlog.moonlang.com/moonlight-free-vocab/classics/light-princess/), George MacDonald
 - [Little Women](https://devlog.moonlang.com/moonlight-free-vocab/classics/little-women/), Louisa May Alcott
+- [The Masque of the Red Death](https://devlog.moonlang.com/moonlight-free-vocab/classics/masque-of-the-red-death/), Edgar Allan Poe
 - [Legends of the City of Mexico](https://devlog.moonlang.com/moonlight-free-vocab/classics/mexico-city-legends/), Thomas A. Janvier
 - [Millions of Cats](https://devlog.moonlang.com/moonlight-free-vocab/classics/millions-of-cats/), Wanda Gág
 - [Moni the Goat-Boy](https://devlog.moonlang.com/moonlight-free-vocab/classics/moni-the-goat-boy/), Johanna Spyri
+- [The Monkey's Paw](https://devlog.moonlang.com/moonlight-free-vocab/classics/monkeys-paw/), W. W. Jacobs
 - [The Mouse and the Moonbeam](https://devlog.moonlang.com/moonlight-free-vocab/classics/mouse-and-moonbeam/), Eugene Field
 - [The Tale of Mrs. Tiggy-Winkle](https://devlog.moonlang.com/moonlight-free-vocab/classics/mrs-tiggy-winkle/), Beatrix Potter
 - [The Story of Mrs. Tubbs](https://devlog.moonlang.com/moonlight-free-vocab/classics/mrs-tubbs/), Hugh Lofting
@@ -80,10 +91,14 @@
 - [Norse Tales for Children](https://devlog.moonlang.com/moonlight-free-vocab/classics/norse-tales/), Peter Christen Asbjørnsen
 - [The Nürnberg Stove](https://devlog.moonlang.com/moonlight-free-vocab/classics/nurnberg-stove/), Ouida
 - [Old Indian Legends](https://devlog.moonlang.com/moonlight-free-vocab/classics/old-indian-legends/), Zitkala-Sa
+- [The Open Window](https://devlog.moonlang.com/moonlight-free-vocab/classics/open-window/), Saki
 - [The Wonderful Wizard of Oz](https://devlog.moonlang.com/moonlight-free-vocab/classics/oz/), L. Frank Baum
 - [Pepper and Salt](https://devlog.moonlang.com/moonlight-free-vocab/classics/pepper-and-salt/), Howard Pyle
 - [The Tale of Peter Rabbit](https://devlog.moonlang.com/moonlight-free-vocab/classics/peter-rabbit/), Beatrix Potter
 - [Pinocchio](https://devlog.moonlang.com/moonlight-free-vocab/classics/pinocchio/), Carlo Collodi
+- [The Ransom of Red Chief](https://devlog.moonlang.com/moonlight-free-vocab/classics/ransom-of-red-chief/), O. Henry
+- [Rikki-Tikki-Tavi](https://devlog.moonlang.com/moonlight-free-vocab/classics/rikki-tikki-tavi/), Rudyard Kipling
+- [Rip Van Winkle](https://devlog.moonlang.com/moonlight-free-vocab/classics/rip-van-winkle/), Washington Irving
 - [Romeo and Juliet](https://devlog.moonlang.com/moonlight-free-vocab/classics/romeo-and-juliet/), William Shakespeare
 - [Rumanian Bird and Beast Stories](https://devlog.moonlang.com/moonlight-free-vocab/classics/rumanian-stories/), Moses Gaster
 - [Folk Tales from the Russian](https://devlog.moonlang.com/moonlight-free-vocab/classics/russian-folk-tales/), Verra Blumenthal
@@ -94,15 +109,20 @@
 - [Sing-Song](https://devlog.moonlang.com/moonlight-free-vocab/classics/sing-song/), Christina Rossetti
 - [Six Little Ducklings](https://devlog.moonlang.com/moonlight-free-vocab/classics/six-little-ducklings/), Katharine Pyle
 - [The Slant Book](https://devlog.moonlang.com/moonlight-free-vocab/classics/slant-book/), Peter Newell
+- [The Legend of Sleepy Hollow](https://devlog.moonlang.com/moonlight-free-vocab/classics/sleepy-hollow/), Washington Irving
 - [Patrañas: Spanish Stories](https://devlog.moonlang.com/moonlight-free-vocab/classics/spanish-stories/), Rachel Harriette Busk
 - [The Tale of Squirrel Nutkin](https://devlog.moonlang.com/moonlight-free-vocab/classics/squirrel-nutkin/), Beatrix Potter
 - [The Tailor of Gloucester](https://devlog.moonlang.com/moonlight-free-vocab/classics/tailor-of-gloucester/), Beatrix Potter
 - [The Tales of Mother Goose](https://devlog.moonlang.com/moonlight-free-vocab/classics/tales-of-mother-goose/), Charles Perrault
 - [The Talking Beasts](https://devlog.moonlang.com/moonlight-free-vocab/classics/talking-beasts/), Kate Douglas Wiggin and Nora A. Smith
 - [The Talking Thrush](https://devlog.moonlang.com/moonlight-free-vocab/classics/talking-thrush/), William Crooke
+- [The Tell-Tale Heart](https://devlog.moonlang.com/moonlight-free-vocab/classics/tell-tale-heart/), Edgar Allan Poe
+- [The Bet](https://devlog.moonlang.com/moonlight-free-vocab/classics/the-bet/), Anton Chekhov
+- [The Necklace](https://devlog.moonlang.com/moonlight-free-vocab/classics/the-necklace/), Guy de Maupassant
 - [Denslow's Three Bears](https://devlog.moonlang.com/moonlight-free-vocab/classics/three-bears/), W. W. Denslow
 - [The Story of the Three Little Pigs](https://devlog.moonlang.com/moonlight-free-vocab/classics/three-little-pigs/), L. Leslie Brooke
 - [Three Minute Stories](https://devlog.moonlang.com/moonlight-free-vocab/classics/three-minute-stories/), Laura E. Richards
+- [To Build a Fire](https://devlog.moonlang.com/moonlight-free-vocab/classics/to-build-a-fire/), Jack London
 - [Treasure Island](https://devlog.moonlang.com/moonlight-free-vocab/classics/treasure-island/), Robert Louis Stevenson
 - [Turkish Fairy Tales](https://devlog.moonlang.com/moonlight-free-vocab/classics/turkish-fairy-tales/), Ignácz Kúnos
 - [The Turkish Jester](https://devlog.moonlang.com/moonlight-free-vocab/classics/turkish-jester/), George Borrow
