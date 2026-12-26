@@ -42,7 +42,7 @@ if (hits) {
 // All workbooks: filter
 const index = $('#index');
 if (index) {
-  const blocks = [...index.querySelectorAll('.block')].map(b => ({b, name: norm(b.querySelector('h2 a').textContent), li: [...b.querySelectorAll('li')].map(n => ({n, t: norm(n.textContent)}))}));
+  const blocks = [...index.querySelectorAll('.block')].map(b => ({b, name: norm(b.querySelector('h2').textContent), li: [...b.querySelectorAll('li')].map(n => ({n, t: norm(n.textContent)}))}));
   const run = () => {
     const q = norm($('#q').value); let n = 0;
     for (const {b, name, li} of blocks) {
@@ -71,3 +71,11 @@ if (words) {
   });
   words.addEventListener('click', ev => { if (words.classList.contains('quiz')) ev.target.closest('.word')?.classList.toggle('open'); });
 }
+
+// Classic list: one-question quiz from the pin
+const ask = $('#quiz');
+if (ask) ask.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-pick]'); if (!b) return;
+  const right = b.dataset.pick === '1', out = ask.querySelector('[role=status]');
+  b.classList.add(right ? 'right' : 'wrong'); out.textContent = right ? out.dataset.right : out.dataset.wrong;
+});
