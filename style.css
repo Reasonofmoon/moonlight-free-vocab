@@ -143,3 +143,27 @@ section.wrap.ask{padding-top:36px;padding-bottom:20px}.ask h2{font-size:28px}.pi
 @media(min-width:1100px){.pinboards.solo{display:grid;grid-template-columns:1fr 731px;gap:40px;align-items:start}.solo .boards{margin-top:0}}
 @media(max-width:860px){.boards.two{grid-template-columns:1fr}}
 @media print{.pinboards{display:none!important}}
+
+/* Language link, and Korean pages */
+.lang{color:#fff;font-size:15px;font-weight:700;text-decoration:none;border:1.5px solid #8d99d8;border-radius:8px;padding:3px 11px}.lang:hover{border-color:#fff}
+.top .brand{margin-right:auto}
+@media(min-width:720px){.lang{order:3}}@media(max-width:719px){.top nav{flex-basis:100%}}
+html[lang=ko]{--text:Andika,"IBM Plex Sans KR","Pretendard Variable","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+html[lang=ko] h1 small{display:block;font:400 20px/1.4 var(--text);margin-top:12px}
+html[lang=ko] .show-ko .word .ko{font-size:18px;color:var(--ink)}html[lang=ko] .word .d{color:var(--soft)}
+.ko-hero{background:var(--night);color:#fff;padding:36px 0 56px}
+.ko-hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.ko-hero .wrap>*{min-width:0}
+.ko-hero h1{font-size:clamp(40px,5.6vw,72px);line-height:1.12}.ko-hero h1 em{display:block;font-style:normal;color:var(--hi)}
+.ko-hero img{border-radius:14px;width:100%}.found{margin:10px 0 0!important;min-height:1.6em;font-size:16px!important}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 20px;margin-top:24px}
+.shots a{display:block;color:var(--ink);text-decoration:none}.shots img{width:100%;border-radius:10px;background:var(--wash)}
+.shots b{display:block;font-size:18px;line-height:1.35;margin-top:10px}.shots span{display:block;color:var(--soft);font-size:14.5px;line-height:1.4;margin-top:2px}.shots .age{display:inline-block;margin-top:6px;color:#8a2432}
+.shots a:hover b{text-decoration:underline;text-underline-offset:4px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:22px 0 0;padding:0;list-style:none;counter-reset:s}
+.how li{counter-increment:s;border-top:3px solid var(--ink);padding-top:14px}.how b{display:block;font-size:20px;margin-bottom:4px}.how b::before{content:counter(s) ". "}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.jump a{border:1.5px solid var(--line);border-radius:8px;padding:7px 13px;text-decoration:none;color:var(--ink);font-size:16px}.jump a:hover{border-color:var(--ink)}.jump span{color:var(--soft)}
+.ko-group{padding-top:44px;scroll-margin-top:8px}.ko-group h3{font-family:var(--display);font-weight:400;font-size:26px;line-height:1.2}
+.ko-books{columns:3 260px;column-gap:32px;margin-top:18px}.ko-books li{padding:7px 0;break-inside:avoid;line-height:1.4}
+[hidden]{display:none!important}#ko-none{padding-top:28px}
+.searching .ko-top,.searching .jump,.searching #all>h2,.searching #more{display:none}.searching #all{padding-top:0}
+@media(max-width:860px){.ko-hero{padding:24px 0 40px}.ko-hero .wrap{grid-template-columns:1fr;gap:20px}.searching .ko-hero img{display:none}.shots{grid-template-columns:1fr 1fr;gap:24px 14px}.shots b{font-size:17px}.how{grid-template-columns:1fr;gap:20px}}
