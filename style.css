@@ -56,7 +56,8 @@ section.wrap{padding-top:64px}
 .books b{font-family:var(--display);font-weight:400;font-size:24px;line-height:1.14}
 .books span{font-size:16px;line-height:1.45}.books i{font-style:normal;margin-top:auto;font-weight:700}
 .books a:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
-.junie-b-jones{--c:#b5303f}.last-kids-on-earth{--c:#0b6b4b}.geronimo-stilton{--c:#8a4a00}
+.junie-b-jones{--c:#b5303f}.last-kids-on-earth{--c:#0b6b4b}.geronimo-stilton{--c:#8a4a00}.diary-of-a-wimpy-kid{--c:#1b5f8c}.wayside-school{--c:#7b2d8b}.magic-tree-house{--c:#3b6a1e}.a-to-z-mysteries{--c:#8b2c5a}.judy-blume{--c:#a33d0e}.kate-dicamillo{--c:#4b3da3}.newbery{--c:#155468}
+.shelf-name{font-size:21px;margin:36px 0 -6px}
 .g-early{--c:#b5303f}.g-chapter{--c:#2f45c5}.g-novel{--c:#5a2d82}.g-ted{--c:#9c2a10}.g-subject{--c:#0b6b4b}.g-esl{--c:#0a5f7a}
 
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:34px 22px;margin-top:26px}
