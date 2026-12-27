@@ -79,3 +79,14 @@ if (ask) ask.addEventListener('click', ev => {
   const right = b.dataset.pick === '1', out = ask.querySelector('[role=status]');
   b.classList.add(right ? 'right' : 'wrong'); out.textContent = right ? out.dataset.right : out.dataset.wrong;
 });
+
+// Pinterest boards: load the official script once, only when a board is close to the screen
+const boards = $('.pinboards');
+if (boards) {
+  const seen = new IntersectionObserver(([x]) => {
+    if (!x.isIntersecting) return;
+    seen.disconnect();
+    const s = el('script'); s.async = true; s.src = 'https://assets.pinterest.com/js/pinit.js'; document.body.append(s);
+  }, {rootMargin: '600px'});
+  seen.observe(boards);
+}
