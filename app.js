@@ -5,37 +5,23 @@ const el = (tag, text, cls) => { const n = document.createElement(tag); if (text
 const norm = s => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').trim();
 const matches = (hay, q) => q.split(' ').every(w => hay.includes(w));
 
-// Home: word card
-const deck = $('#deck') && JSON.parse($('#deck').textContent);
-if (deck) {
-  const card = $('.card-word');
-  let i = Math.max(0, deck.findIndex(c => c.w === card.querySelector('.w').textContent));
-  $('#next').addEventListener('click', () => {
-    i = (i + 7) % deck.length;
-    const c = deck[i];
-    card.querySelector('.w').textContent = c.w;
-    card.querySelector('.pos').textContent = c.p;
-    card.querySelector('.d').textContent = c.d;
-    const x = card.querySelector('.x');
-    const m = c.x.match(new RegExp(`\\b${c.w.slice(0, Math.max(3, c.w.length - 3))}[\\w'’]*`, 'i'));
-    x.replaceChildren(...(m ? [c.x.slice(0, m.index), el('mark', m[0]), c.x.slice(m.index + m[0].length)] : [c.x]));
-    const a = card.querySelector('.from a');
-    a.textContent = c.b; a.href = c.u;
-    card.classList.remove('new'); void card.offsetWidth; card.classList.add('new');
-  });
-}
-
-// Home: search free lists and collections as you type. Enter goes to the full index.
+// Home: search free lists, collections and single words as you type. Enter goes to the full index.
 const hits = $('#hits');
 if (hits) {
-  let data;
+  let data, wordAt;
   $('#q').addEventListener('input', async ev => {
     const q = norm(ev.target.value);
     if (!q) return hits.replaceChildren();
     data ??= await fetch(root + 'search.json').then(r => r.json());
     if (norm($('#q').value) !== q) return;
-    const found = data.filter(d => matches(norm(d.t + ' ' + (d.a ?? '')), q)).slice(0, 7);
-    hits.replaceChildren(...(found.length ? found.map(d => { const a = el('a', d.t); a.href = root + d.u; a.append(el('span', d.k)); return a; }) : [el('p', 'No list with that name yet. Press Find it to search every workbook title.')]));
+    const found = data.filter(d => matches(norm(d.t + ' ' + (d.a ?? '')), q)).slice(0, 6);
+    if (q.length > 2) {
+      wordAt ??= await fetch(root + 'word-index.json').then(r => r.json());
+      if (norm($('#q').value) !== q) return;
+      const rows = wordAt.filter(([w]) => norm(w).startsWith(q)).sort((a, b) => a[0].length - b[0].length).flatMap(([w, at]) => at.map(([slug, title, s, i]) => ({t: w, u: `words/${slug}/#w-${s}-${i}`, k: title})));
+      found.push(...rows.slice(0, 7));
+    }
+    hits.replaceChildren(...(found.length ? found.map(d => { const a = el('a', d.t); a.href = root + d.u; a.append(el('span', d.k)); return a; }) : [el('p', 'No free list or word matches yet. Press Find it to search every workbook title.')]));
   });
 }
 
@@ -106,7 +92,8 @@ function korean() {
   const lead = put('.book-head .lead', classic ? '원작에서 고른 단어 ' + n + '개입니다. 단어마다 한글 뜻과 그 단어가 나온 문장이 있습니다.' : '책을 읽는 순서대로 묶은 단어 ' + n + '개입니다. 단어마다 한글 뜻과 예문이 있습니다.');
   if (middle) lead.append(' ', el('strong', '중학생 이상에게 권합니다.'));
   put('[data-print]', '인쇄하기'); put('.acts .alt', classic ? '원작 무료로 읽기 (영어)' : '영한 PDF 받기'); put('.book-head .save', 'Pinterest에 저장');
-  put('.offer h2', '책 전체를 다루는 워크북'); put('.offer .btn', 'TPT에서 워크북 보기 (영어)'); $('.offer .plain')?.remove();
+  for (const h of words.querySelectorAll('.chapter h3')) { const s = h.querySelector('span'); if (s) s.textContent = s.textContent.replace(/\D+/, '') + '구간'; if (h.dataset.ko) h.lastChild.textContent = ' ' + h.dataset.ko; }
+  put('#all-words', '단어 ' + n + '개 모두 보기'); put('.pinbox h2', '나중에 볼 수 있게 저장하세요'); put('.pinbox .btn', 'Pinterest에 저장'); $('.more-kit')?.remove(); put('.offer h2', '책 전체를 다루는 워크북'); put('.offer .btn', 'TPT에서 워크북 보기 (영어)'); $('.offer .plain')?.remove();
   put('.lists h2', classic ? '다른 작품' : '같은 시리즈 단어장');
   const crumb = $('.crumbs'), home = el('a', '한국어 안내'); home.href = root + 'ko/'; crumb.replaceChildren(home);
   const nav = $('.top nav'), all = el('a', '전체 작품'), more = el('a', '챕터북 단어장'); all.href = root + 'ko/#all'; more.href = root + 'ko/#more'; nav.replaceChildren(all, more); nav.ariaLabel = '주요 메뉴';
