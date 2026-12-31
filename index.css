@@ -142,7 +142,7 @@ dialog{border:0;padding:0;width:min(900px,96vw);max-height:94vh;background:#e2e7
 .tight{font-size:14.500px;line-height:1.35}.tight .match p,.tight .blank li{padding-block:4px}.tight th,.tight td{padding-block:4px;font-size:13.500px!important}.tight .blank i{font-size:13.500px}
 
 @media(max-width:1080px){
-.head,.book-head{grid-template-columns:1fr}
+.head,.book-head{grid-template-columns:minmax(0,1fr)}
 .bench{grid-template-columns:minmax(220px,1fr) minmax(0,2fr)}.side{grid-column:1/-1;border-left:0;border-top:1px solid var(--rule);display:grid;grid-template-columns:1.300fr 1fr;align-items:start}.sheet{border-bottom:0;border-right:1px solid var(--rule);min-height:0}
 .art{grid-template-columns:repeat(4,1fr)}.cols{grid-template-columns:1fr 1fr}.chapter dl{grid-template-columns:1fr}.word:nth-last-child(2){border-bottom:1px solid var(--rule)}}
 @media(max-width:720px){
